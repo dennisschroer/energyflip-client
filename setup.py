@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="energyflip-client",
-    version="0.2.2",
+    version="0.3.0",
     author="Dennis Schroer",
     author_email="dev@dennisschroer.nl",
     description="Client for EnergyFlip",
@@ -20,5 +20,5 @@ setuptools.setup(
         "Programming Language :: Python :: 3",
         "Topic :: Home Automation"
     ],
-    python_requires='>=3.6'
+    python_requires='>=3.12'
 )
